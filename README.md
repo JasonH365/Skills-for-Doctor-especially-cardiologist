@@ -1,5 +1,5 @@
 # Skills-for-Doctor-especially-cardiologist
-此版本是基于workbuddy skill基础上，整合 Grokbot。搜集两个bot所侧重的相关领域信息。GitHub此版本将相较于Work Buddy Skill更加全面。 两平台均为lite版本，而非我进行长期信息沉淀和验证后的版本。 
+此版本是基于workbuddy skill基础上，整合 Grokbot。搜集两个bot所侧重的相关领域信息。GitHub此版本将相较于Work Buddy平台发布的Skill更加全面。 两平台均为个人制作的lite版本，且均非官方版本。仅用于个人学习和交流。 
 优点是信息面较全，信息实时性较高，并针对重复信息进行合并过滤。 
 日报主要涵盖以下内容：
 
