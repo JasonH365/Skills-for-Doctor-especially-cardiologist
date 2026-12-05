@@ -1,22 +1,32 @@
-# Skills-for-Doctor-especially-cardiologist
-cursor/add-cardio-pharma-skill-5d0c
-Including frontier medical information, research, data analysis, office work
+# Skills-for-cardiologist-Frontier-Daily
 
-## Skills Catalog / 技能目录
+This version integrates information gathered via Grokbot with the "Cardiovascular & Pharmaceutical Frontiers" skill originally developed for the Workbuddy platform. By combining the specialized focus areas of both bots, this version offers a more comprehensive overview. Please note that both are "lite" versions created by an individual and are not official products; they are intended solely for personal learning and discussion.
 
-### [心血管相关医药前沿日报 (Cardiovascular Pharma Frontier Daily)](cardio-pharma-frontier-daily-lite/)
-**Version:** 0.9.1 multi-agents lite version
+The key strengths of this skill include its broad scope, high degree of real-time updates, and the ability to filter out or consolidate redundant information.
 
-A reusable pharmaceutical daily briefing skill package featuring two independent collection streams and one merger stream that produce a traceable Markdown daily briefing (and Friday weekly summary). The frontier stream focuses on cardiovascular, imaging/devices, AI-healthcare, and authoritative journal research. The MNC stream tracks 25 pharmaceutical companies using only official sources, outputting new clinical trials, regulatory submissions, and business transactions.
+The daily digest covers the following areas:
 
-cursor/soften-readme-wording-567f
-此版本是个人整理的 lite 版技能与工作流说明，用来搜集心血管与医药相关领域信息。编写时参考了 Work Buddy 的 skill 思路，并纳入了 Grok Bot 侧的采集与汇总方式。本仓库与 Work Buddy、Grok Bot 没有官方关系，不是它们的附属产品，也不代表由它们发布或背书。这里公开的是 lite 版本，不是我进行长期信息沉淀和验证后的版本。
+I. Real-time updates on innovative drugs, sourced from major multinational corporations (MNCs), biopharmaceutical company websites, clinical trial registries, reputable in-depth industry publications (prioritized), and pharmaceutical analysis/commentary.
 
-优点是信息面较全，信息实时性较高，并针对重复信息进行合并过滤。
+II. Information regarding medical device registration and domestic/international business development (BD) in the pharmaceutical sector, including relevant investment-focused sources.
 
-此版本是基于workbuddy skill基础上，整合 Grokbot。搜集两个bot所侧重的相关领域信息。GitHub此版本将相较于Work Buddy平台发布的Skill更加全面。 两平台均为个人制作的lite版本，且均非官方版本。仅用于个人学习和交流。 
-优点是信息面较全，信息实时性较高，并针对重复信息进行合并过滤。 
-main
+III. Content from authoritative medical journals, including the *NEJM*, *BMJ*, *The Lancet*, and *JAMA*, as well as cardiovascular-specific journals such as *EHJ*, *Circulation*, *JACC*, and their respective sub-journals.
+
+IV. News concerning the intersection of healthcare and AI, primarily sourced from X (formerly Twitter).
+
+V. Cutting-edge AI news, focusing on articles highlighted on X.
+
+VI. Interesting developments in new technology and innovation.
+
+VII. Current affairs, with sensitive topics excluded. Where applicable, items are labeled to indicate whether the information is verified, fictional, or unverified.
+All sources are provided with accompanying links.
+
+If there are sources that have been omitted, sources you would prefer to have excluded, or additional sources you would like to see included, please contact the author.
+
+此版本是基于workbuddy平台上发布的心血管医药前沿skill基础上，整合Grokbot下所得的信息来源。搜集两个bot所侧重的相关领域信息。此版本将更加全面。 两平台均为个人制作的lite版本，且均非官方版本。仅用于个人学习和交流。 
+
+此skill优点是信息面较全，实时性较高，并针对重复信息进行合并过滤。 
+
 日报主要涵盖以下内容：
 
 一.创新药相关的实时播报。信源来自各大MNC，Biopharm官方网站，临床研究注册官方网站，知名深度公众号（有一定优先性），医药分析观察。
@@ -35,4 +45,10 @@ main
 信源会注明链接及来源。
 
 如有未纳入，不希望纳入或者需要纳入信源的，请联系作者。
-main
+
+## ❤️ Support My Work
+
+Help keep medical AI skills free, open-source,
+and continuously updated.
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/AuroraHealthy)
