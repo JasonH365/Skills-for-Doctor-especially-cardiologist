@@ -1,4 +1,14 @@
 # Skills-for-Doctor-especially-cardiologist
+cursor/add-cardio-pharma-skill-5d0c
+Including frontier medical information, research, data analysis, office work
+
+## Skills Catalog / 技能目录
+
+### [心血管相关医药前沿日报 (Cardiovascular Pharma Frontier Daily)](cardio-pharma-frontier-daily-lite/)
+**Version:** 0.9.1 multi-agents lite version
+
+A reusable pharmaceutical daily briefing skill package featuring two independent collection streams and one merger stream that produce a traceable Markdown daily briefing (and Friday weekly summary). The frontier stream focuses on cardiovascular, imaging/devices, AI-healthcare, and authoritative journal research. The MNC stream tracks 25 pharmaceutical companies using only official sources, outputting new clinical trials, regulatory submissions, and business transactions.
+
 cursor/soften-readme-wording-567f
 此版本是个人整理的 lite 版技能与工作流说明，用来搜集心血管与医药相关领域信息。编写时参考了 Work Buddy 的 skill 思路，并纳入了 Grok Bot 侧的采集与汇总方式。本仓库与 Work Buddy、Grok Bot 没有官方关系，不是它们的附属产品，也不代表由它们发布或背书。这里公开的是 lite 版本，不是我进行长期信息沉淀和验证后的版本。
 
@@ -25,3 +35,4 @@ main
 信源会注明链接及来源。
 
 如有未纳入，不希望纳入或者需要纳入信源的，请联系作者。
+main
