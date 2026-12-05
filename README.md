@@ -1,6 +1,12 @@
 # Skills-for-Doctor-especially-cardiologist
+cursor/soften-readme-wording-567f
+此版本是个人整理的 lite 版技能与工作流说明，用来搜集心血管与医药相关领域信息。编写时参考了 Work Buddy 的 skill 思路，并纳入了 Grok Bot 侧的采集与汇总方式。本仓库与 Work Buddy、Grok Bot 没有官方关系，不是它们的附属产品，也不代表由它们发布或背书。这里公开的是 lite 版本，不是我进行长期信息沉淀和验证后的版本。
+
+优点是信息面较全，信息实时性较高，并针对重复信息进行合并过滤。
+
 此版本是基于workbuddy skill基础上，整合 Grokbot。搜集两个bot所侧重的相关领域信息。GitHub此版本将相较于Work Buddy平台发布的Skill更加全面。 两平台均为个人制作的lite版本，且均非官方版本。仅用于个人学习和交流。 
 优点是信息面较全，信息实时性较高，并针对重复信息进行合并过滤。 
+main
 日报主要涵盖以下内容：
 
 一.创新药相关的实时播报。信源来自各大MNC，Biopharm官方网站，临床研究注册官方网站，知名深度公众号（有一定优先性），医药分析观察。
