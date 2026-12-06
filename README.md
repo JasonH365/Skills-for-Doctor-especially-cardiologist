@@ -46,6 +46,20 @@ If there are sources that have been omitted, sources you would prefer to have ex
 
 如有未纳入，不希望纳入或者需要纳入信源的，请联系作者。
 
+## 📦 Download / 下载
+
+**Latest Release / 最新版本:** [cardio-pharma-frontier-daily-lite 0.9.3 (integrated lite)](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/tag/v0.9.3)
+
+Download the skill package directly:
+- **[⬇️ cardio-pharma-frontier-daily-lite-0.9.3.zip](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/download/v0.9.3/cardio-pharma-frontier-daily-lite-0.9.3.zip)** (recommended / 推荐)
+
+直接下载技能包：
+- **[⬇️ cardio-pharma-frontier-daily-lite-0.9.3.zip](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/releases/download/v0.9.3/cardio-pharma-frontier-daily-lite-0.9.3.zip)** (推荐)
+
+Other options / 其他方式:
+- Browse the [`cardio-pharma-frontier-daily-lite/`](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/tree/main/cardio-pharma-frontier-daily-lite) folder on GitHub
+- Download the [full repository ZIP](https://github.com/JasonH365/Skills-of-Cardiologist-AND-CRP-Frontier-daily/archive/refs/heads/main.zip)
+
 ## ❤️ Support My Work
 
 Help keep medical AI skills free, open-source,
